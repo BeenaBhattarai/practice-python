@@ -1,5 +1,4 @@
 def my_function():
-    print("Hello!!!!")
-    print("Bye,Bye!!!")
+    print("Hello Beena!!!")
 
 my_function()
