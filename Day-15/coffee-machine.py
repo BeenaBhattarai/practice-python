@@ -54,7 +54,7 @@ def process_coins():
 def is_transaction_successful(money_received, drink_cost):
     if money_received >= drink_cost:
         returned_money = round(money_received - drink_cost , 2)
-        print(f"Here is your change ${returned_money}")
+        print(f"Here is your change: ${returned_money}")
         global profit
         profit += drink_cost
         return True
