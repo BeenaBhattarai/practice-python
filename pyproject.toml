@@ -4,7 +4,9 @@ version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.15"
-dependencies = []
+dependencies = [
+    "prettytable>=3.19.0",
+]
 
 [project.scripts]
 practice-python = "practice_python:main"
