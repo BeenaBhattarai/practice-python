@@ -71,7 +71,7 @@ def make_coffee(resource, coffee):
 is_on = True
 # Asking the requirements to user:
 while is_on:
-    coffee = input("What would you like? (espresso/latte/cappuccino):").lower()
+    coffee = input("What would you like to have? (espresso/latte/cappuccino):").lower()
     if coffee == "off":
         is_on = False
     elif coffee == "report":
